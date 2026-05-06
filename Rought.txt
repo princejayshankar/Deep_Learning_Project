@@ -1,0 +1,209 @@
+what is Deep learning?---------------------
+
+-Deep learning is a type of machine learning that uses multi-layer neural networks to automatically learn patterns and features from large amounts of data.
+
+-Deep learning is a part of machine learning that helps computers learn from data in a way similar to the human brain. It uses neural networks with many layers to understand patterns in data. Each layer learns something new, starting from simple features and moving to more complex ones
+
+what is neuron?----------------------------------------
+-A neuron is a basic unit of a neural network that receives input, processes it, and produces an output.
+
+what is neural network?
+-A neural network is a group of connected neurons that work together to learn patterns from data.
+How a neural network works (simple steps):
+Input layer takes data (like numbers or pixels).
+The data is passed to hidden layers of neurons.
+Each neuron multiplies inputs by weights, adds a bias, and applies an activation function.
+The output layer gives the final result (prediction or decision).
+If the result is wrong, the network adjusts its weights using backpropagation.
+This process repeats until the network learns and gives accurate results.
+
+what is the active function?--------------------------------------------------
+-An activation function is a function that decides whether a neuron should be activated or not.
+Common activation functions:
+ReLU: outputs the value if it is positive, otherwise zero
+Sigmoid: outputs values between 0 and 1
+Tanh: outputs values between −1 and 1
+
+how do neural networks learns?------------------------------------
+-Neural networks learn by finding and correcting their mistakes again and again.
+-Neural networks learn by making predictions, measuring errors, and updating weights to improve accuracy over time.
+
+what is Gradient Descent?----------------------------
+
+Gradient Descent is an algorithm used to reduce error by updating model parameters step by step.
+How it works (easy steps):
+Start with random weights
+Calculate the error (loss)
+Find the gradient (direction of maximum error)
+Move weights in the opposite direction
+Repeat until the error is minimum
+
+what is Stochastic Gradient Descent----------------------------------------
+Stochastic Gradient Descent, the model updates its weights using one training example at a time instead of the whole dataset.
+How it works (easy steps):
+Take one data point
+Calculate the error
+Update the weights
+Move to the next data point
+Repeat for many iterations (epochs)
+
+👉 Why use SGD?
+Faster for large datasets
+Uses less memory
+Helps escape local minima (because of noise)
+
+Forward Propagation====================
+Forward propagation is the process where input data is passed from input layer to output layer to make a prediction.
+
+Backpropagation============
+Backpropagation is the process of sending the error backward through the network to update weights.
+
+
+
+==============================================================================
+Convolutional Neural Networks (CNN)
+=============================================================================
+what is Convolutional Neural Networks (CNN)?
+-Convolutional Neural Network (CNN) is a type of AI model that helps computers see and understand images, just like humans do.
+It is mainly used for:
+Image recognition
+Face detection
+Object identification (car, dog, cat)
+
+-Detection is an AI task where the model identifies an object and also shows its location in an image or video.-==Object Detection models (YOLO, SSD)
+
+what is Max Pooling?----------------------------------
+-Max Pooling is a layer used in CNNs to reduce the size of an image feature map.
+
+How it works:
+It looks at a small area of the image
+Keeps only the maximum (largest) value
+Removes less important details
+
+-Flattening is a step in Convolutional Neural Networks (CNNs) where the 2D feature maps are converted into a 1D vector
+
+How Do Fully Connected Layers Work in CNNs?------------------------------------
+Fully Connected (FC) layers are the final layers of a Convolutional Neural Network.
+They are responsible for making the final decision or prediction.
+
+How they work (Step by Step)
+1️⃣ Input from Flattening
+After convolution and pooling, the output is flattened into a 1D vector.
+2️⃣ Every neuron is connected
+In a fully connected layer, each neuron is connected to all neurons from the previous layer.
+3️⃣ Weighted sum + activation
+Each neuron:
+Multiplies inputs by weights
+Adds a bias
+Applies an activation function (ReLU, Softmax, etc.)
+4️⃣ Decision making
+The FC layer combines all learned features and decides:
+What the object is (cat, dog, car, etc.)
+
+What is Softmax?--------------------------------------
+- Softmax is an activation function used in the output layer of a neural network for multi-class classification.
+What does it do?
+Converts raw scores (called logits) into probabilities
+Output values are between 0 and 1
+Sum of all outputs = 1
+
+
+What is Cross-Entropy Loss?-------------------------------------
+It is a loss function that tells how wrong the model’s prediction is.
+Used mainly for:
+Classification problems
+Especially with Softmax output
+
+
+What is a Recurrent Neural Network (RNN)?-----------------------------
+-An RNN is a neural network that remembers past information and uses it to make decisions about the present.
+-Recurrent Neural Network (RNN) is a type of neural network used for sequence data—data where order matters
+
+What is the Vanishing Gradient Problem?--------------------------------
+-The vanishing gradient problem happens when gradients become very small during backpropagation, so the network fails to learn long-term dependencies.
+-Vanishing Gradient problem tab hoti hai jab training ke time gradients bahut chhote hote jaate hain, is wajah se RNN long-term cheezein learn nahi kar pata.
+
+What is LSTM?-----------------------------
+LSTM (Long Short-Term Memory) is a special type of Recurrent Neural Network (RNN) designed to remember information for a long time.
+
+How LSTMs Work in Practice: Visualizing Neural Network Predictions?-------------------------
+-Big Picture
+An LSTM processes data step by step (time step by time step), keeps important information in memory, and uses it to make better predictions over sequences.
+Visualization helps us see what the model is remembering and predicting at each step.
+
+
+what is Self-Organizing Map (SOM)?------------
+-Self-Organizing Map (SOM) is an unsupervised learning technique that reduces high-dimensional data into a low-dimensional map while preserving similarity and data structure.
+
+-Iska kaam hota hai high-dimensional data ko 2D ya low-dimensional map mein convert karna.
+
+what is Revisit k-Means?
+K-Means helps in understanding SOM because both rely on distance-based clustering, and SOM extends the K-Means idea by adding neighborhood learning and topology preservation.
+
+
+How Self-Organizing Maps (SOMs) Learn: Unsupervised Deep Learning Explained?-------------------------------
+-Self-Organizing Maps (SOMs) use unsupervised learning to discover hidden patterns and structure in data without using labeled outputs. Their main goal is to convert high-dimensional data into a low-dimensional (usually 2D) map, making complex data easier to understand and visualize.
+
+
+What is a Boltzmann Machine?----------------------------------------------------------------
+-A Boltzmann Machine (BM) is a type of neural network used in deep learning that learns patterns and probability distributions from data without labels.
+-Boltzmann Machine data ke hidden patterns ko probability ke through seekhta hai.
+
+What are Energy-Based Models (EBMs)?-----------------------------------------
+-Energy-Based Models are deep learning models that assign an energy value to each input, where lower energy means the input is more likely or more correct.
+-Jo input “achha / correct” hota hai uski energy kam hoti hai, aur jo galat hota hai uski energy zyada hoti hai.
+
+What is a Restricted Boltzmann Machine (RBM)?---------------------------------------
+-A Restricted Boltzmann Machine is an energy-based, unsupervised neural network with one visible layer and one hidden layer, used to learn patterns in data.
+
+What is a Restricted Boltzmann Machine (RBM)?-------------------------------------
+A Restricted Boltzmann Machine (RBM) is an energy-based, unsupervised neural network with one visible layer and one hidden layer, used to learn patterns and hidden features from data.
+
+What is Contrastive Divergence?-------------------------------------------------------
+-Contrastive Divergence is a fast, approximate learning algorithm used to train energy-based models like Restricted Boltzmann Machines by minimizing the difference between real data and reconstructed data.
+
+What is a Deep Belief Network (DBN)?---------------------------------
+-A Deep Belief Network is a deep generative neural network formed by stacking multiple Restricted Boltzmann Machines, where each layer learns features from the previous layer.
+
+What is an Autoencoder?-------------------------------------
+-An Autoencoder is an unsupervised neural network that learns to compress input data into a smaller representation and then reconstructs the original data from it.
+-Autoencoder ek unsupervised neural network hai jo input data ko compress karta hai aur phir usi data ko wapas reconstruct karna seekhta hai
+
+HOW to work?----------------------------------------------------------
+=Autoencoder is trained by minimizing reconstruction error between input data and its reconstructed output using backpropagation.
+
+hidden layer 
+=Overcomplete autoencoders use hidden layers larger than input, but require sparsity, regularization, or noise to prevent identity mapping and extract meaningful features
+
+Sparse Autoencoder ----------------------------------------------------------------
+-A Sparse Autoencoder is an autoencoder that applies a sparsity constraint so that only a few neurons are active at a time, helping the network learn meaningful features and prevent overfitting.
+-Sparse Autoencoder ek aisa autoencoder hota hai jisme sparsity constraint lagaya jaata hai, jisse sirf kuch neurons hi active rehte hain aur overfitting kam hoti hai..
+
+
+Denoising Autoencoder – ---------------------------------------------
+-A Denoising Autoencoder is an autoencoder trained to reconstruct clean data from noisy input, helping the model learn robust features and act as a regularization technique.
+
+Contractive Autoencoder – -------------------------
+-A Contractive Autoencoder is an autoencoder that adds a penalty on the encoder’s sensitivity to input changes, forcing the model to learn stable and robust features.
+
+Stacked Autoencoder – -----------------------------------
+-A Stacked Autoencoder is a deep neural network formed by stacking multiple autoencoders layer by layer to learn hierarchical feature representations.
+-Stacked Autoencoder ek deep neural network hota hai jisme multiple autoencoders ko layer-by-layer stack karke complex features learn kiye jaate hain.
+
+What is Simple Linear Regression?-----------------------------------------------
+Simple Linear Regression is a machine learning algorithm used to find a relationship between two variables:
+X → Input / Independent variable
+Y → Output / Dependent variable
+
+
+What is Multiple Linear Regression?---------------------------------------------------------
+Multiple Linear Regression is an extension of Simple Linear Regression where:
+👉 One dependent variable (Y)
+👉 Two or more independent variables (X₁, X₂, X₃, …)
+
+What is Logistic Regression?--------------------------------
+Logistic Regression is a supervised machine learning algorithm used for classification problems, not prediction of continuous values.
+
+what ia Data Preprocessing?---------------------------
+Data Preprocessing is the process of cleaning, transforming, and organizing raw data to make it suitable for machine learning models.
+
